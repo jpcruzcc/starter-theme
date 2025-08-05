@@ -1,0 +1,699 @@
+:root {
+  --blue-50: oklch(0.97 0.014 254.604);
+  --blue-100: oklch(0.932 0.032 255.585);
+  --blue-200: oklch(0.882 0.059 254.128);
+  --blue-300: oklch(0.809 0.105 251.813);
+  --blue-400: oklch(0.707 0.165 254.624);
+  --blue-500: oklch(0.623 0.214 259.815);
+  --blue-600: oklch(0.546 0.245 262.881);
+  --blue-700: oklch(0.488 0.243 264.376);
+  --blue-800: oklch(0.424 0.199 265.638);
+  --blue-900: oklch(0.379 0.146 265.522);
+  --blue-950: oklch(0.282 0.091 267.935);
+  --slate-50: oklch(0.984 0.003 247.858);
+  --slate-100: oklch(0.968 0.007 247.896);
+  --slate-200: oklch(0.929 0.013 255.508);
+  --slate-300: oklch(0.869 0.022 252.894);
+  --slate-400: oklch(0.704 0.04 256.788);
+  --slate-500: oklch(0.554 0.046 257.417);
+  --slate-600: oklch(0.446 0.043 257.281);
+  --slate-700: oklch(0.372 0.044 257.287);
+  --slate-800: oklch(0.279 0.041 260.031);
+  --slate-900: oklch(0.208 0.042 265.755);
+  --slate-950: oklch(0.129 0.042 264.695);
+  --font-primary: "Inter", sans-serif;
+  --font-secondary: "Work Sans", sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-desktop: 1200px;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 3rem;
+  --spacing-xl: 4rem;
+  --spacing-2xl: 6rem;
+  --spacing-3xl: 8rem;
+  --spacing-4xl: 10rem;
+  --spacing-5xl: 12rem;
+  --spacing-6xl: 14rem;
+  --spacing-7xl: 16rem;
+  --spacing-8xl: 18rem;
+  --spacing-9xl: 20rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+  -webkit-appearance: button;
+}
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type=search] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--slate-900);
+  background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.site-branding {
+  position: relative;
+  z-index: 99;
+}
+
+.site-header {
+  background-color: var(--blue-50);
+}
+.site-header .header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-sm);
+}
+.site-header .header-container .main-navigation ul {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-header .header-container .main-navigation ul li {
+  position: relative;
+}
+.site-header .header-container .main-navigation ul li a {
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  color: var(--slate-600);
+  padding: 0.5rem var(--spacing-sm);
+  display: block;
+  transition: color 0.2s;
+}
+.site-header .header-container .main-navigation ul li a:hover, .site-header .header-container .main-navigation ul li a:focus {
+  color: var(--blue-500);
+}
+.site-header .header-container .main-navigation ul li.has-children > a::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1.3em;
+  height: 1.3em;
+  margin-left: 0.3em;
+  background: currentColor;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>');
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>');
+  background-repeat: no-repeat;
+  background-size: contain;
+  transition: all 0.3s ease;
+}
+.site-header .header-container .main-navigation ul li.has-children:hover > a::after, .site-header .header-container .main-navigation ul li.has-children:focus-within > a::after {
+  transform: translate(0, 3px);
+  opacity: 0.8;
+}
+.site-header .header-container .main-navigation ul li ul.sub-menu,
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu,
+.site-header .header-container .main-navigation ul li ul.dropdown-menu {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  min-width: 180px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-xs);
+  z-index: 10;
+  flex-direction: column;
+  gap: 0;
+}
+.site-header .header-container .main-navigation ul li ul.sub-menu li,
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu li,
+.site-header .header-container .main-navigation ul li ul.dropdown-menu li {
+  width: 100%;
+  text-align: center;
+}
+.site-header .header-container .main-navigation ul li ul.sub-menu li:not(:last-child),
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu li:not(:last-child),
+.site-header .header-container .main-navigation ul li ul.dropdown-menu li:not(:last-child) {
+  border-bottom: 1px solid var(--slate-200);
+}
+.site-header .header-container .main-navigation ul li ul.sub-menu li a,
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu li a,
+.site-header .header-container .main-navigation ul li ul.dropdown-menu li a {
+  color: var(--slate-700);
+  font-size: var(--font-size-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+.site-header .header-container .main-navigation ul li ul.sub-menu li a:hover, .site-header .header-container .main-navigation ul li ul.sub-menu li a:focus,
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu li a:hover,
+.site-header .header-container .main-navigation ul li ul.sub-sub-menu li a:focus,
+.site-header .header-container .main-navigation ul li ul.dropdown-menu li a:hover,
+.site-header .header-container .main-navigation ul li ul.dropdown-menu li a:focus {
+  color: var(--blue-700);
+}
+.site-header .header-container .main-navigation ul li:hover > ul, .site-header .header-container .main-navigation ul li:focus-within > ul {
+  display: flex;
+}
+.site-header .mobile-menu-toggle {
+  display: none;
+  position: relative;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+}
+.site-header .mobile-menu-toggle .hamburger {
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.8rem;
+  height: 1.2rem;
+  transform: translate(-50%, -50%);
+}
+.site-header .mobile-menu-toggle .hamburger-line {
+  display: block;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--slate-700);
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(0.4, 2, 0.6, 1);
+}
+.site-header .mobile-menu-toggle .hamburger-line:nth-child(1) {
+  top: 0;
+  width: 100%;
+}
+.site-header .mobile-menu-toggle .hamburger-line:nth-child(2) {
+  top: 50%;
+  width: 100%;
+  left: 0;
+  transform: translateY(-50%);
+}
+.site-header .mobile-menu-toggle .hamburger-line:nth-child(3) {
+  bottom: 0;
+  width: 100%;
+}
+.site-header .mobile-menu-toggle.is-active .hamburger-line:nth-child(1) {
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+.site-header .mobile-menu-toggle.is-active .hamburger-line:nth-child(2) {
+  opacity: 0;
+  width: 0;
+}
+.site-header .mobile-menu-toggle.is-active .hamburger-line:nth-child(3) {
+  bottom: 50%;
+  transform: translateY(50%) rotate(-45deg);
+}
+.site-header .mobile-navigation {
+  border-radius: var(--radius-xl);
+  display: none;
+  position: fixed;
+  top: 127px;
+  left: 0;
+  width: 100vw;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  z-index: 99;
+  padding: var(--spacing-xs) 0;
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  transform: translateY(-20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.3s cubic-bezier(0.4, 2, 0.6, 1), opacity 0.3s;
+}
+.site-header .mobile-navigation ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.site-header .mobile-navigation ul li {
+  position: relative;
+}
+.site-header .mobile-navigation ul li a {
+  display: block;
+  padding: var(--spacing-sm);
+  color: var(--slate-700);
+  font-size: var(--font-size-md);
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.site-header .mobile-navigation ul li a:hover, .site-header .mobile-navigation ul li a:focus {
+  color: var(--blue-700);
+}
+.site-header .mobile-navigation ul li.has-children > a::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.3em;
+  background: currentColor;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>');
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>');
+  background-repeat: no-repeat;
+  background-size: contain;
+  transition: transform 0.3s ease;
+}
+.site-header .mobile-navigation ul li.has-children:focus-within > a::after {
+  transform: rotate(270deg) translate(0, 2px);
+}
+.site-header .mobile-navigation ul li ul {
+  display: none;
+  background: var(--blue-25);
+  padding-left: var(--spacing-xs);
+  border-left: 2px solid var(--blue-100);
+}
+.site-header .mobile-navigation ul li ul li a {
+  font-size: var(--font-size-sm);
+  padding: var(--spacing-sm) var(--spacing-sm);
+  border-bottom: none;
+}
+.site-header .mobile-navigation ul li.open > ul {
+  display: block;
+}
+.site-header .mobile-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 23, 42, 0.6);
+  z-index: 98;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.site-header .mobile-overlay.active {
+  display: block;
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .site-header .header-container .main-navigation {
+    display: none;
+  }
+  .site-header .header-container .mobile-menu-toggle {
+    display: block;
+  }
+  .mobile-navigation {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vw;
+  }
+}
+.mobile-navigation[hidden] {
+  display: none !important;
+}
+
+.mobile-navigation:not([hidden]) {
+  height: 100%;
+  display: block;
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-navigation li ul {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0.4, 2, 0.6, 1);
+}
+
+.mobile-navigation li.open > ul {
+  display: block;
+  max-height: 500px;
+}
+
+.container {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+}
+
+.wellcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-xl) var(--spacing-2xl);
+  background-color: var(--blue-200);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  margin: var(--spacing-lg) auto;
+}
+.wellcome h2 {
+  font-size: var(--font-size-4xl);
+  color: var(--blue-900);
+  margin-bottom: var(--spacing-md);
+}
+.wellcome p {
+  font-size: var(--font-size-lg);
+  color: var(--slate-700);
+  margin-bottom: var(--spacing-lg);
+}
+.wellcome ul, .wellcome ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wellcome ul li, .wellcome ol li {
+  font-size: var(--font-size-md);
+  color: var(--slate-600);
+  margin-bottom: var(--spacing-sm);
+}
+.wellcome ul li a, .wellcome ol li a {
+  color: var(--blue-900);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.wellcome ul li a:hover, .wellcome ol li a:hover {
+  color: var(--blue-700);
+}/*# sourceMappingURL=main.css.map */
